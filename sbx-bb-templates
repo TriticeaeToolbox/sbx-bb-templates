@@ -36,7 +36,7 @@ NAME=$(basename "$WS_DIR")
 NAME="${NAME,,}"
 NAME="${NAME//[^[:alnum:]]/-}"
 NAME=$(sed -E 's/-+/-/g; s/-$//' <<< "$NAME")
-NAME="claude-$NAME"
+NAME="claude-bb-templates-$NAME"
 
 # Get existing sandboxes
 running=$(sbx ls -q)
